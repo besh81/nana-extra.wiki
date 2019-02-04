@@ -1,0 +1,24 @@
+# propertygrid
+
+## usage
+It is used like any other control.
+
+	// include the header
+	#include "propertygrid.h"
+	...
+	// declare the control
+	nana::propertygrid propgrid;
+	...
+	// use the control
+	auto cat = propgrid.append("category name"); // append category
+	cat.append(nana::propertygrid::pgitem_ptr(new nana::pg_string_uint("label1", "100"))); // append unsigned int property
+	cat.append(nana::propertygrid::pgitem_ptr(new nana::pg_color("color1", "255,0,0"))); // append color property
+	...
+	// connect the events
+	propgrid.events().property_changed([](const nana::arg_propertygrid& arg)
+	{
+		...
+	});
+	
+
+<img src="https://github.com/besh81/nana-extra/screenshots/propertygrid.png" alt="propertygrid" height="300"></a>
