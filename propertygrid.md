@@ -21,4 +21,4 @@ It is used like any other control.
 	});
 	
 
-<img src="https://github.com/besh81/nana-extra/screenshots/propertygrid.png" alt="propertygrid" height="300"></a>
+<img src="https://github.com/besh81/nana-extra/blob/master/screenshots/propertygrid.png" alt="propertygrid" height="450"></a>
