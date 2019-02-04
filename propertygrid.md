@@ -1,4 +1,6 @@
-# propertygrid
+# nana::propertygrid
+
+## Member functions
 
 ## usage
 
