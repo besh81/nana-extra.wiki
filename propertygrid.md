@@ -2,7 +2,7 @@
 
 ## Member functions
 
-## usage
+## Usage
 
 	// include the header
 	#include "propertygrid.h"
