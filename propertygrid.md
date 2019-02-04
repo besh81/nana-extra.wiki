@@ -1,7 +1,6 @@
 # propertygrid
 
 ## usage
-It is used like any other control.
 
 	// include the header
 	#include "propertygrid.h"
