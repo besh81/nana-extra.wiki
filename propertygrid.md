@@ -1,6 +1,6 @@
 # nana::propertygrid
 
-## Member functions
+### [Read documentation](https://besh81.github.io/nana-extra/propertygrid.html)
 
 ## Usage
 
@@ -22,4 +22,4 @@
 	});
 	
 
-<img src="https://github.com/besh81/nana-extra/blob/master/screenshots/propertygrid.png" alt="propertygrid" height="450"></a>
+<img src="https://github.com/besh81/nana-extra/blob/master/screenshots/propertygrid.png" alt="propertygrid" height="450">
