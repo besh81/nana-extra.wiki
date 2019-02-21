@@ -1,6 +1,6 @@
 # nana::propertygrid
 
-### [Read documentation](https://besh81.github.io/nana-extra/propertygrid.html)
+### <a href="https://besh81.github.io/nana-extra/propertygrid.html" target="_blank">Read documentation</a>
 
 ## Usage
 
