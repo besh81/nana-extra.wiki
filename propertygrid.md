@@ -1,11 +1,13 @@
 # nana::propertygrid
 
 ### <a href="https://besh81.github.io/nana-extra/propertygrid.html" target="_blank">Read documentation</a>
+#### <a href="https://github.com/besh81/nana-extra/blob/master/propertygrid/demo.cpp" target="_blank">Check demo.cpp</a>
 
 ## Usage
 
 	// include the header
 	#include "propertygrid.h"
+	#include "pgitems.h"
 	...
 	// declare the control
 	nana::propertygrid propgrid;
@@ -20,6 +22,5 @@
 	{
 		...
 	});
-	
 
 <img src="https://github.com/besh81/nana-extra/blob/master/screenshots/propertygrid.png" alt="propertygrid" height="450">
