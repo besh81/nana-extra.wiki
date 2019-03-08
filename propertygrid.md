@@ -1,7 +1,7 @@
 # nana::propertygrid
 
 ### <a href="https://besh81.github.io/nana-extra/propertygrid.html" target="_blank">Read documentation</a>
-#### <a href="https://github.com/besh81/nana-extra/blob/master/propertygrid/demo.cpp" target="_blank">Check demo.cpp</a>
+#### <a href="https://github.com/besh81/nana-extra/blob/master/propertygrid/demo/main.cpp" target="_blank">Check demo.cpp</a>
 
 ## Usage
 
